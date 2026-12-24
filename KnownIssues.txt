@@ -1,0 +1,25 @@
+
+version: 1.0 , course number - 261011903 , task number: 3
+bugs descriptions: None
+
+changes(what was change and where the line that got change was):
+
+in File college the following changes:
+Added updates for new committees, added HashSet for updates
+
+in File lecturer the following changes:
+Added MyUpdate function that prints a message for new added committees
+
+Added Files:
+Added Observer Interface
+
+The 3 design patterns:
+1. observer - when a new committee is added we send a message to all the lecturers.
+              the ability to send a message to a group of observers who need to get the message
+              the problem is that when a subject that wants to send a message automatically to a large number og objects
+2. singleton - every college has one instance.
+               there will be only one instance off a specific class for the reminder of the program lifespan
+               the problem is when there is one object that need a lot of resources and the program don't want to expand all those resources on a large number of this object
+3. facade - our College file is a facade
+            makes the user experience a lot easier when only needed to interact with one class
+            the problem is that there is a large number of objects who interact with one another
